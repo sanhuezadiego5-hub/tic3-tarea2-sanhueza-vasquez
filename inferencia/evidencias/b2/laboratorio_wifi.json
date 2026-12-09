@@ -1,0 +1,36 @@
+{
+  "reason": "GUI sin ESP conectada al cambiar a WiFi de laboratorio",
+  "firmware_build": "/home/diego/tic3/build-b2",
+  "tic3_b1_stream": true,
+  "tic3_b2": true,
+  "profiles_enabled": [
+    "LAB.SISTEMAS DE COMUNICACIONES",
+    "WiFi_Mesh-845158"
+  ],
+  "laboratory_server": "192.168.0.17",
+  "data_port": 5001,
+  "control_port": 5000,
+  "device": "ESP32-S3-redacted",
+  "device_ip": "192.168.0.43",
+  "online": true,
+  "configuration": {
+    "accel_hz": 200,
+    "accel_range": 8,
+    "interval_ms": 1000,
+    "accel_samples": 0,
+    "mode": "parallel",
+    "transport": "tcp",
+    "format": "binary",
+    "blocks": 2
+  },
+  "config_error": null,
+  "acquisition_started": false,
+  "active_model": "Naive_Bayes",
+  "destination": "raspberry",
+  "flash_hash_verified": true,
+  "sha256": {
+    "sample_project.bin": "76e6c3d93cd653597620035d370087333a6e59d18a18afa5e6ae40485de88930",
+    "bootloader/bootloader.bin": "7dae57509bc4a61ea364af15ac17813bde2d5d40353288a3f604264324c2d227",
+    "partition_table/partition-table.bin": "b000481677b29b9cbcdb5c96d49453459172089566fbe36caec122cfa9ebd6ee"
+  }
+}

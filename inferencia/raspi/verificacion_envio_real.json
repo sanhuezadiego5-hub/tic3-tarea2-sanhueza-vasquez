@@ -1,0 +1,37 @@
+{
+  "boot_folder": "ESP32-S3-redacted_62674f09c96b52e5",
+  "transport": "tcp",
+  "encoding": "binary",
+  "flows": {
+    "acceleration": {
+      "blocks": 289,
+      "first_seq": 0,
+      "last_seq": 288,
+      "consecutive": true,
+      "nominal_hz": 400,
+      "mean_xyz_last60": 403.46666666666664,
+      "error_counters_max": {
+        "buffer_dropped": 0,
+        "fifo_errors": 0,
+        "fifo_skipped_frames": 0,
+        "i2c_errors": 0,
+        "output_dropped_blocks": 0
+      }
+    },
+    "angular_velocity": {
+      "blocks": 289,
+      "first_seq": 0,
+      "last_seq": 288,
+      "consecutive": true,
+      "nominal_hz": 400,
+      "mean_xyz_last60": 403.46666666666664,
+      "error_counters_max": {
+        "buffer_dropped": 0,
+        "fifo_errors": 0,
+        "fifo_skipped_frames": 0,
+        "i2c_errors": 0,
+        "output_dropped_blocks": 0
+      }
+    }
+  }
+}

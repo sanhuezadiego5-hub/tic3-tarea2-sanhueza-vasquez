@@ -1,0 +1,9 @@
+{
+  "regression_tests": 18,
+  "protocol_fixture_tests": 6,
+  "malformed_packages_rejected": 7,
+  "sanitized_models": 6,
+  "json_parser": "ASan/UBSan passed; leak detector disabled because unsupported under runtime ptrace",
+  "prueba_pc": "720/720 classes, numeric tolerances passed",
+  "esp32_metrics": "physical BMI270 Naive Bayes inference latency observed: 278.932-280.215 ms; no RAM measurement and no per-model latency for the other five models; see grafica_esp32.json"
+}

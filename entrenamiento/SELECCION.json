@@ -1,0 +1,954 @@
+{
+  "operation": "seleccion_de_modelos_entrenados",
+  "training_performed": false,
+  "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01",
+  "models": [
+    "Naive_Bayes",
+    "Random_Forest",
+    "SVM_RBF",
+    "CNN",
+    "LSTM",
+    "Stacking"
+  ],
+  "display_names": {
+    "Stacking": "CNN+LSTM"
+  },
+  "specification": {
+    "path": "/home/diego/tic3/Tarea_2/TIC3_Tarea2_6_modelos_corregido (1).docx",
+    "sha256": "2bea1d7fd83d32dbe8545428f44d00bf70be54f39bcdec7b6f70d01d94ed0b5b",
+    "adopted_on": "2026-11-16",
+    "ml": [
+      "SVM",
+      "Naive Bayes",
+      "Random Forest"
+    ],
+    "dl": [
+      "CNN sobre GAF",
+      "LSTM",
+      "CNN+LSTM"
+    ]
+  },
+  "copied_files": [
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_val_reporte.json",
+      "sha256": "bc1b250431e4a699198f37000d9e5e4190b331c87ad0c1093e9dd9d620fcbb28"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/dispositivos.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/dispositivos.json",
+      "sha256": "757484214e4935fb831860a4c2f59203a08acdaa489e8769392daf48db533e32"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_train_predicciones.csv",
+      "sha256": "daca6b1d7f2ba2f1920bf7dd99576372aacee41f134a09afe41a090d6496139b"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_train_confusion.npy",
+      "sha256": "e428fc75f4b2fb2d230b9620b6a28f0768d590187cd751cb6ea5ff06d9e29802"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_test_reporte.json",
+      "sha256": "720fc3c2738c5facd5eafc794872e087272dac262e9c489e56d7eb4dafe27352"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_test_confusion.npy",
+      "sha256": "07b919d6818b5ea493c7e2dd3d83b5b59ba3783b77fa158bac44f5cf5c098b3c"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_train_predicciones.csv",
+      "sha256": "5db3b32c579f117fb5cc9b56c3cfbffd840f6aa417a269e4210cc176acbf18ba"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_test_confusion.png",
+      "sha256": "37e75be92d6a2d806ecd18fcbc2255ec88d5e2edad6b499c0df47ba18f4e58b4"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_val_confusion.png",
+      "sha256": "943f16375c27dede94813fee5a7739c4394a485b2f278db6cad821853210a187"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_historial.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_historial.csv",
+      "sha256": "a58478f56342c3505be0e8e04373dc630cb47d4e655f79e91a4ec444faba9737"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN.keras",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN.keras",
+      "sha256": "fb741b7fb7dbad5d8570f47f7522908ced5d90fedff8c648af65857e44b47e41"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_val_confusion.png",
+      "sha256": "25ff15f6c799c5a0ed0a50dc18291091b2a8540049269a4d9da9d4d19c88b7aa"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_train_confusion.png",
+      "sha256": "4b6414316f4290e4e9c5ad6e066b860c5e881c863258f4b81eeee7428f7ff853"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_test_confusion.npy",
+      "sha256": "43dd21037778bb752cf0fde7f680ee3dfe5122771fbb112413a20d0f7c6a81af"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_val_confusion.png",
+      "sha256": "b1725d7dbf81e8cb31f8bf61a848ff94a1b0f379a60e5838768fd6dd15345e12"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_train_confusion.npy",
+      "sha256": "abf342cafacc6e6d9e5e9b3208594493d06de30d5596da804c7e979bfbbf8ac7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_train_predicciones.csv",
+      "sha256": "c491890d7d6aac57f01f120d5fa5d9f0f34214084d411a7e292e74238c6c80a7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_test_predicciones.csv",
+      "sha256": "60ec31f49e32f5ed69a69bd013f38f35f47d7087cbd4654c372fcd286e767e8c"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_test_predicciones.csv",
+      "sha256": "cb28df68b72726a096fa26f2f4daecb5a67f04522abfa8e4848d0361a2a87770"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_val_predicciones.csv",
+      "sha256": "c02764c3477ffec0a90d1c5c5cba3638c87156d07e9b2f68ffb5c58634a0ae92"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_val_confusion.npy",
+      "sha256": "ee82abb9c68529e6eeb48828288571a993a504981000bfc6af4b3b0dc010c271"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_arquitectura.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_arquitectura.json",
+      "sha256": "683fb698a88379fe5846f2f6103f57a8c238cb79039240f6b60580a31a4baa46"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_val_reporte.json",
+      "sha256": "3c9dc8b85afe2da33faef7894c80c2a65d951db15ce0aa8c23295c46515d3b2a"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_val_reporte.json",
+      "sha256": "8ba441c006d480aa0fda598e5f5ac92bbea704bd92fefa73b9dcac8af3b6295f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_train_reporte.json",
+      "sha256": "ff0f8169262417e98a6edbd533a5cc1d25277ca76ce6ae4ca2630f08af9e1427"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_train_reporte.json",
+      "sha256": "2d65a6eaefc7dd190c7fef83588433835741d361c1e5c412ee4456ab5f2a2bbe"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking.keras",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking.keras",
+      "sha256": "9850ce9847137d64995043834f0e74d26df22a1fbd2cdbe86d585cfde8ee9e43"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_test_confusion.npy",
+      "sha256": "34c338c5ba07999756a3262e31e0264d8b902f28c57e06f79bf642b8f4e0e484"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_train_reporte.json",
+      "sha256": "d4be003f7cbdfa577900a4ae9508104934d1640e8a7e04beec1b830e6c43e396"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_test_reporte.json",
+      "sha256": "6d5b35460a98e8a0b25e8eb5f045fb3729913b0efc25e916a509b6803ed59c62"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_curvas.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_curvas.png",
+      "sha256": "a7f1b0756afdc1f3780ccb8a3e2463befacb1d3f6d848cc5792867bff1a08bfa"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_arquitectura.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_arquitectura.json",
+      "sha256": "0857023ec10af1fb46918387021c9aa4d5a7ae687e5beca4c4434275f824f1b9"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_train_confusion.png",
+      "sha256": "de9f6ccfb6563eef296eee7d65d85d6f131542f5af8af92de1618ee22ce9bda3"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_test_confusion.npy",
+      "sha256": "69914644797cb84551c8506520e567f3102a96775e1b49a4b3489f963cda48cf"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes.joblib",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes.joblib",
+      "sha256": "a16d5df0f3a37d5ef2602c9d43e7610a69dab2a7d9154f62d1e38627f8f4663e"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_train_predicciones.csv",
+      "sha256": "46c0dc942429fee7e56f0dd016cd9a4dedf02051b605e6ae37a56a680f0b04c4"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_arquitectura.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_arquitectura.json",
+      "sha256": "ab522282c168aa63d82c6337919f2c71191f0ad27234c04c2601db9d2d0b24b6"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_train_confusion.npy",
+      "sha256": "6f4e272b6195874b563ee9afaaf7b252811c79cfa887085ff628a374ad620804"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_val_predicciones.csv",
+      "sha256": "ffdd3b81fec0fac12647b2c2a663861435dfc1a1acd954fcc946b7e53e5adbfc"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_val_reporte.json",
+      "sha256": "84ec1dd13919f1b74239d2c84d8ebbcd4a3bf6e0ccd4b247931a63fe610a4e55"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_train_confusion.npy",
+      "sha256": "d4af86506009431a65d2cce624b800e536e7c4e7504decd26b0e3d0759658534"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_test_reporte.json",
+      "sha256": "adab523b92e391ca64755daa3a58c45f7dc77a08f7bd8d588efffa950d15cd87"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_train_confusion.png",
+      "sha256": "132343a9aa4fedef59b5a7e4e5767a12082a5d3e7038f1c92fbea994cecd32c3"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/particiones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/particiones.csv",
+      "sha256": "e79d60d02836066ba39005ca19a696e48e92afbbe6cd8d4519b74e027f89d424"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_test_predicciones.csv",
+      "sha256": "fa53dc0835c9d12a77fa21cff081207725d3cf1327e0c4db534e1d6bb32272d2"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_train_reporte.json",
+      "sha256": "1d15b2f5e6971b79b19d81bcb23633872be2b6a1dd3f0fd3821b60cafd0ac026"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_test_reporte.json",
+      "sha256": "ddf045aab8fb1a156faf0ae1b6390bbf5b1bde032f89ce0e405f1956bf982191"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_test_reporte.json",
+      "sha256": "29d2006d2bccad0d5cf846ad61d2417be8e618bea5b9e3c00d4768555b7c4a4d"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_train_confusion.png",
+      "sha256": "6851fd170df50dec262b24532fd0a1cafb1db1b84633ac92549d414ea392b03a"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_test_confusion.png",
+      "sha256": "5b205eb773c54b1e6d1e62cc8d1eea94fd9a9fac3a4fe71d232955742d78c2de"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_train_confusion.npy",
+      "sha256": "60102beb3fbe26773de310e4f76b751340df52b8bec0c76f2363b2b52ee7fb48"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_val_reporte.json",
+      "sha256": "9f049695262893ebbcd7f95e70a3f5d833ab9a96d2c8814f50d4b3fa92f77473"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_test_confusion.npy",
+      "sha256": "130df2b138e7e8607eb9f957247d97e7750db05ddedaf93ed54acb25d1f0b4da"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_val_confusion.png",
+      "sha256": "a2a05d68ddf0ffde42a8fb7ceb9eba6c60d442e0c2267815cce3078d933d6593"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_historial.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_historial.csv",
+      "sha256": "92d2bce030840086563b483d2da1d171e9ac342657ecc13095ce86f713626dbb"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_val_confusion.npy",
+      "sha256": "e46f739a6225cb84488c18d812b867a4279cb82077c20072e24af08988c9c46f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_train_predicciones.csv",
+      "sha256": "6a17ae8fb836db396ea69ab44c856b632846fd46ac7a36f0d6f4b98e541230ba"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_test_confusion.png",
+      "sha256": "164a0a787463c29b61842dde6e33733009e1b9236f43c68e1e4146b63e88630a"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_train_confusion.png",
+      "sha256": "24cc33dc047a955a6610c94e8c87ccb2c5dc820a8ea68f26be6fb2e16d0e01a6"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/preprocesamiento.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/preprocesamiento.json",
+      "sha256": "86a66e1b1afbc856ccb94771f4a0e481c209e764af12293dc7c3a3fe9a4105f4"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_val_predicciones.csv",
+      "sha256": "f06257332b3fb80c08e292034a1769aa9e9a3d495477969cda3f1fe4a7a9a44d"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/orden_caracteristicas.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/orden_caracteristicas.json",
+      "sha256": "e68ee4d36bfe573b358e99f88eeea0f8e7c01d347874aaa0121e9a3ac7d017dc"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM.keras",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM.keras",
+      "sha256": "0da2d012c661d6fa3401fdf62cd601ea9dba17ca3fc7cc3d02a8225547b29bf4"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_curvas.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_curvas.png",
+      "sha256": "09fb0a0783c58bb7fff72a39d3bde898bbda82a3ff30ee1a448663cd2f083298"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_test_predicciones.csv",
+      "sha256": "49f4987a984e4c7e1e08f3c564bf0ff6981eb823f63618328018cd1ec2f980ce"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_train_reporte.json",
+      "sha256": "6a0995c6140d7f9def676968343ee852d37d10d23ec61cc910035f2404dcf5c1"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF.joblib",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF.joblib",
+      "sha256": "186651b4f5e2cbd6383fa124bf21cb0a58416891dabe285188cb576df3165e60"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_val_confusion.npy",
+      "sha256": "312c802efb1b072a525271e63d7232d5f86991395490b4c2dcd93ad5593413ca"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_test_confusion.png",
+      "sha256": "180e4e7e74c15a326eaf87eeb630d5c48e25cb7fb1f6815aad3164fcd7d8b0c9"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_val_confusion.npy",
+      "sha256": "43be5d3555f536f1e05c4836acebb4c5a1db1d0da32c6b4c2c75da78899b4e05"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_test_confusion.png",
+      "sha256": "631b9988da89640bc30ab8627cf5e894fa835e0f19f2277485a57d5089a95a0f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_train_reporte.json",
+      "sha256": "f1eb948105043a77961ae43f5a173a4d5886b236dedaa2855b043a86713922c5"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_test_predicciones.csv",
+      "sha256": "b45c547566692801d146188ab5fa4fda57e932dfbe9410f47aba8dcac49db85a"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_val_confusion.png",
+      "sha256": "d7e50ce090d1094074dd5b191d7b67681c518e3b02b6dfa0b80280b63b33185f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_val_confusion.npy",
+      "sha256": "f67b3b96f919c815a028fdac5146083eac2630590a06a449bf56ef0e4c049b6d"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_test_confusion.png",
+      "sha256": "42fee2b30e3d173fbbcf786ae59465a9e53d452bb024832a256c33f04f04addf"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_val_predicciones.csv",
+      "sha256": "08c26a9f71d9d6a2a67f8c1699e60d2887210804bb32834ed9b5cb0be8bfec6a"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest.joblib",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest.joblib",
+      "sha256": "6da0d17a8376a3548f030e8a44050808551b6caea1a0eb16fd998ff0e20c9047"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_test_confusion.npy",
+      "sha256": "7c3f53e2164d0fe50d3cfd49a17fed731b03ee98c7c337c71024ae272548bddb"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_val_predicciones.csv",
+      "sha256": "dd40c5c89e41d8910097a2e137fdc2d9a63dc8d52761873968eb0b3917a6a8f0"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_test_reporte.json",
+      "sha256": "bdff97449064dea5e91c414d217b5b31a072f803fbda54e8ca49d014021f5d46"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/CNN_curvas.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/CNN_curvas.png",
+      "sha256": "81292115271c9e305077f6249e94273df97c9266e3f04d0e11530cdbae9669b5"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Random_Forest_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Random_Forest_val_confusion.png",
+      "sha256": "ad4ee923dcbef0f71487c07fd338a02e8f159f2d2e304f85974696fabba2b4c7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_train_predicciones.csv",
+      "sha256": "9589a0691b85a5cdf88be3f23a8cd5a73ea4b3c44e8deb68b7ce479f16466ada"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_train_confusion.npy",
+      "sha256": "1367298784c565c0b5a936351cee40e1da0eb2b4be779b874668471ed58c5083"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_val_predicciones.csv",
+      "sha256": "4935ee928946ea78c23ad5106749ea45fcdaf0734b7638359205f6b70162e633"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_historial.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_historial.csv",
+      "sha256": "3f151ca8dc0c0f117b9546ef262924a541b6dbb92d71d91ac6d658ccca81df23"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/LSTM_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/LSTM_test_predicciones.csv",
+      "sha256": "832179fe57cb6e8c34f4ecb481bd946f105c4fc4ce1fe9202b22978d581778ba"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/SVM_RBF_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/SVM_RBF_train_confusion.png",
+      "sha256": "095a67afac18d0a98463ad4732ad413dbfe1e60a24b0336cb98a604188d1c541"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Naive_Bayes_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Naive_Bayes_val_reporte.json",
+      "sha256": "dfed05b78755127775f4423a12675050a977b1e5d058c5574f2b1ba059c88434"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/Stacking_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/Stacking_val_confusion.npy",
+      "sha256": "d3b09caf9532a31e4d65297aee7402006896309bc8fe26907346eee915961342"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto/requirements-lock.txt",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto/requirements-lock.txt",
+      "sha256": "c740ada2cccc488269860b4755118eb0feafcfffef8b12d3927e34533ad0da53"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_val_reporte.json",
+      "sha256": "f7a9e8dbb818cf49ff14aaca300e4e89988ea3f59082e56fdbfe3cbf25df032b"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/dispositivos.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/dispositivos.json",
+      "sha256": "757484214e4935fb831860a4c2f59203a08acdaa489e8769392daf48db533e32"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_train_predicciones.csv",
+      "sha256": "5198cc75e0d6f42b2e707c14a1dfbcd57a075952116d0de66b0a310f48bf9740"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_train_confusion.npy",
+      "sha256": "c7c1d5a4ef1d15ee37090f42b3cba9582d07ca64e3e5552c8a1e6da556db9b68"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_test_reporte.json",
+      "sha256": "03124be1a3792c66b1e7b75b62f07b9c5b364e534f56fcdb205179596604bc13"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_test_confusion.npy",
+      "sha256": "9cdf9b1b0d44b080cd36323a05a1936314d51224423a4c1078d46bb69d925adf"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_train_predicciones.csv",
+      "sha256": "29cb86e3ea199abaede91ceaef890f95551f882ab64537d5dfd3eb1f29ef357b"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_test_confusion.png",
+      "sha256": "2a90f0d7d5f2e263dbbb8d13623a136e730b1078b4c2d4adc45bcacc3e22b7f6"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_val_confusion.png",
+      "sha256": "4dbabab28204de3fd60639e1f1096630cda1be2e35997dbab5f1da28076035fc"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_historial.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_historial.csv",
+      "sha256": "c23bd7e86c201e5511febc237cd0700cc43cd3109d7ae313ea6cbbb8efe0936e"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN.keras",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN.keras",
+      "sha256": "2351bdffe11e01132fba0c4dc225923d8ab6f44119ceb3706e480bbf20a83e16"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_val_confusion.png",
+      "sha256": "f9a17903a713eb8b3fa7df30c10fcc5230c0f34baffa67b9c042abeb81fa6dd6"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_train_confusion.png",
+      "sha256": "c816283c11b166ca2038a2deb29ffaf6f038f580db126345e6d410570983f8a7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_test_confusion.npy",
+      "sha256": "da685e703b8122c53e9c4b163fbb585685b7f5ec67e69f7028784823c4766af6"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_val_confusion.png",
+      "sha256": "9baf7e4a7b4c19695be5256049c74560db69f5b4322306d672684e5e1a131b1b"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_train_confusion.npy",
+      "sha256": "86c6df732d76c6a44d7f5f1b4936dab68893415ffd15e9e89b1a73eef9ca86d2"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_train_predicciones.csv",
+      "sha256": "7ee8b499f689ff14677a59b2d40bf9d9e5b1f1a95574066d6febb3ffd6fdca68"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_test_predicciones.csv",
+      "sha256": "146714957eb94566d3ce29557bf5b4c8aad73d024ab35eea1674f737d2f08bbd"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_test_predicciones.csv",
+      "sha256": "55697032b57950afca7e2141d2c57d3c7752f868efc03c238ecee31f7984acd0"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_val_predicciones.csv",
+      "sha256": "114ee2ac4ed5c68c3b6bc3b800624f5ba3643b28b3c40ce2c96638e0ef847f93"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_val_confusion.npy",
+      "sha256": "033063547ea0619513f72a8aee2756e0a93c8e2c8827608a4e9eaed125f873ee"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_arquitectura.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_arquitectura.json",
+      "sha256": "683fb698a88379fe5846f2f6103f57a8c238cb79039240f6b60580a31a4baa46"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_val_reporte.json",
+      "sha256": "c36caf5a26306aabc8dd7b643f4aa480e4baad5270d4b089c9644965db53c060"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_val_reporte.json",
+      "sha256": "2276133bd1525b443b371c8cd3772632f80e0c43709d0f2d3abc673c2243a577"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_train_reporte.json",
+      "sha256": "466a24bc8010fc41437f69af5e98f223bf57e627449532af334fb9619930cf8b"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_train_reporte.json",
+      "sha256": "6aca9d9c9a3f36a90c327ba883d495e2271af875a3e0301b2893cc03121f91a7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking.keras",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking.keras",
+      "sha256": "0957d9e881358e88fa5acb617695d9752dcd695522d859d6a6184bb0d90eca2b"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_test_confusion.npy",
+      "sha256": "bde53d81adaec7e019ce27c818a99696c8b614079c7bb971c8893f8c45501a3e"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_train_reporte.json",
+      "sha256": "1f042bc30104b5c3e0a378bb27cf89658987d4caecf7570a98ac5544309fe0e7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_test_reporte.json",
+      "sha256": "c4b40660a9a3b10a2ed81bffd1f1cd11959f31afac11f191d1ab9d184ee64341"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_curvas.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_curvas.png",
+      "sha256": "4c2ee548e87b7e8935827e71667a8e4ba3a1022694d18c835c68e0f667c63bc2"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_arquitectura.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_arquitectura.json",
+      "sha256": "0857023ec10af1fb46918387021c9aa4d5a7ae687e5beca4c4434275f824f1b9"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_train_confusion.png",
+      "sha256": "c60c644cfa962084c1e60be3296081a7dea1a251c080c4e6bfba33ae7695c761"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_test_confusion.npy",
+      "sha256": "ed9835b539bb515b7e6b10a4c704944fca08fabb3f34417ef01938b0d250ec19"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes.joblib",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes.joblib",
+      "sha256": "975ea519b1bee121b022ee3796dfea29b7e1277e0c565bd988e32df06c381923"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_train_predicciones.csv",
+      "sha256": "deb0d392a8c461e274988e75d9328d0fef93ad73a836ccc787c258421cf0218f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_arquitectura.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_arquitectura.json",
+      "sha256": "ab522282c168aa63d82c6337919f2c71191f0ad27234c04c2601db9d2d0b24b6"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_train_confusion.npy",
+      "sha256": "311a60d5813d3f16d86bea12e48cfcc27b537918b32f0055864ff86a1112753f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_val_predicciones.csv",
+      "sha256": "5b3c03bcbdca575923bc91e85ccfe57f55c9e3fd39e50d7b3ac6431a03e9a756"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_val_reporte.json",
+      "sha256": "1ab747e6294f1803be0466acf440c80aff263c2b77b170d3dd027d28cbd5d12e"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_train_confusion.npy",
+      "sha256": "89d8dce919291e9caeb89801a04bdb5cc92fc2f39877a507347b442c3353fd5b"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_test_reporte.json",
+      "sha256": "29db5c1dbcab8273b861dc0c53473ad2f651dd26aa563399263f07e1c73a0b54"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_train_confusion.png",
+      "sha256": "089036b5eed363c9fb4505107b7add157ea50ddb0fa5a2f84cc465620f19a422"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/particiones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/particiones.csv",
+      "sha256": "91be8aa38820cdc9badb9932520bd5149967472246202d0a3e22753d950a9b83"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_test_predicciones.csv",
+      "sha256": "fbee01e9f9e9c4261181514ddcc9fa8e3af1c1bca7a5fc1279c78d5732ce44ae"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_train_reporte.json",
+      "sha256": "c3c68080abd7e4883672fbd6a585c955e08da1ff28bfd889aa8c904afe5346ef"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_test_reporte.json",
+      "sha256": "454f80cea9de97292367bb127ab5f2d534f3452029d54adc6911e0a5fbec2cae"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_test_reporte.json",
+      "sha256": "cbd3ad0592df97880ac7b612f7d702089f37932890d81eda7308a1a2d1b1a0f4"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_train_confusion.png",
+      "sha256": "736b96e256acd36061076dd9a2d695a54f9dbdb0e2cbbccbfe3a7e1c303297fb"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_test_confusion.png",
+      "sha256": "cb2f4dd8ba658db168ce3a14ed771c82ea25990941962fda0a958e21a49a0222"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_train_confusion.npy",
+      "sha256": "72e9c3bc44a85865da468a07cf01a04f39f435315ce59528d6aedad38504f5aa"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_val_reporte.json",
+      "sha256": "f342e9972c815a66adb3062d9548f33692e5dc38b1dabc6b6c852f55fb6c115e"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_test_confusion.npy",
+      "sha256": "be1bf5417fe0fdc6714f6e339083d3370cc553ba06269de120c5f51fa15ecd24"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_val_confusion.png",
+      "sha256": "f8baa22e109738967b353160064d7c43732be4c2061a2bb17be1d32d4539e174"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_historial.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_historial.csv",
+      "sha256": "8983934f49e65eb244400b7fdde756c097611a6cf952b68f253739e7e4493a39"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_val_confusion.npy",
+      "sha256": "d798992157ee69d0069cc50c1206dbfdd65c7179a52d33736f26141e6a4da308"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_train_predicciones.csv",
+      "sha256": "86b042bd929ccdfc449847f37356586e8f0e457b66a75396400f01bd36ecb832"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_test_confusion.png",
+      "sha256": "2dd1ec330eb51f944013cd23e660e5da00ec99ba9917368c58549d7b2599f193"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_train_confusion.png",
+      "sha256": "f275d7f961c420b341d9cd9bfa04aff3293e88627f6baebf049ee022d2ef64f9"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/preprocesamiento.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/preprocesamiento.json",
+      "sha256": "bbea83a22f0eb59339f8d441cee6616f4856a9053432ee6b79541d228353b290"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_val_predicciones.csv",
+      "sha256": "e193a7a1a0f6998b0473d3034835aa9a22809e95703572d404b29583f60716a7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/orden_caracteristicas.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/orden_caracteristicas.json",
+      "sha256": "e68ee4d36bfe573b358e99f88eeea0f8e7c01d347874aaa0121e9a3ac7d017dc"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM.keras",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM.keras",
+      "sha256": "100b02941d2b1599b4c7af0200bcfae8e8d78e9cf04496925724eb70a8fca05a"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_curvas.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_curvas.png",
+      "sha256": "85ec94854ae3cd05a6356d9f7aca0a7f0b93694642a65fe12ece7422e4c31fd4"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_test_predicciones.csv",
+      "sha256": "0dc70d540d25552484b3a1cfdd758588f9e95cbeff5407f8e27857fb6ccdd082"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_train_reporte.json",
+      "sha256": "81d81d23be0fdaec64acc96905d3f9226148803e7b7bc4767826ae8d79595a56"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF.joblib",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF.joblib",
+      "sha256": "dac08054faeebf607b0bca683b9c58360b7da831a137c946ca4816147926db9f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_val_confusion.npy",
+      "sha256": "c76f29c9b257b4ec006c93c6d6900d86509296c3462c9409c074e2ad9fe20882"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_test_confusion.png",
+      "sha256": "27adfef92ae5e0c0b8896795170c50ab8a83b427fa8e8b2f845fbb0fe9c33fc2"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_val_confusion.npy",
+      "sha256": "c463eb06ffd5a8329f3f96abe6e38e486f830c65b48b1757ef58c7f3570e59fa"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_test_confusion.png",
+      "sha256": "f41b4f77b3ccb8362a0012353d612c004d6b2961aceb57cbe1f50c40b0130590"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_train_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_train_reporte.json",
+      "sha256": "acef81e6d73a8e83176e043c84b9aa51a278bd35d385a63ee1c8ace4e037479f"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_test_predicciones.csv",
+      "sha256": "1b317263adcfc6ac1b61cf6fd22406820768c9d83dc6141e8ec62256d69a0f80"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_val_confusion.png",
+      "sha256": "8de723c63e36b97a59a89e8262e9ad7baf247d655c3754d517b7d874f968c5f5"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_val_confusion.npy",
+      "sha256": "8a297bcf4dc8a77a963c05a91506d52359ba3c80c1770e3dfca1be3d05b8c289"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_test_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_test_confusion.png",
+      "sha256": "252c275cfa13fd860c234bfd35d779e8013bd9166aedc05405682a136bb1e5c4"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_val_predicciones.csv",
+      "sha256": "8ddad4cdec205d1fe30b923127e3435af44bcd7bfe486724443f9ffb045ef597"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest.joblib",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest.joblib",
+      "sha256": "e58850fb57cae465ad9ff316d72c41c38ed32b50409eb661f88d540ee8abda6d"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_test_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_test_confusion.npy",
+      "sha256": "3fee07e388866dc5ffc2338e6a51813e77221051f0131afe5b4c8803125e7f81"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_val_predicciones.csv",
+      "sha256": "7307c0901d58285214099bcdfdccc7c951f706bb16669ea5cda1b017f1330b77"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_test_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_test_reporte.json",
+      "sha256": "2ad84cc02571791d4845239393de07ad8057125f2ddf693a37f41fe4e4040862"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/CNN_curvas.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/CNN_curvas.png",
+      "sha256": "be30217dacf2df2184bd76126feb95f8cda73b8ce2fc0805daa04f990dd4321e"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Random_Forest_val_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Random_Forest_val_confusion.png",
+      "sha256": "ebeafc65008951f7fae4a0895d277f8e214b1911625fe6a7adaf4aafd1fcbcc5"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_train_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_train_predicciones.csv",
+      "sha256": "f9b8795f32107f882acfcf396db0f39bdf84a5099c9ed25547714a4eade885d9"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_train_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_train_confusion.npy",
+      "sha256": "b0736b43cd57610dfc1be93cc694b1fe5813f39d7283dddea9049cd61ab5c022"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_val_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_val_predicciones.csv",
+      "sha256": "0ea15e39d73c08b23b37fe73bf49cab6e268e0ddb9326777ada42a3ef383c0d9"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_historial.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_historial.csv",
+      "sha256": "03cf04d627b3967a00e2786e4f0050755ee01b0b378c29a701d24fd239a85aad"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/LSTM_test_predicciones.csv",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/LSTM_test_predicciones.csv",
+      "sha256": "8b417310f994de44680ffd8de208f78f3282b759c9e64a0cc3146a3af638fe78"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/SVM_RBF_train_confusion.png",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/SVM_RBF_train_confusion.png",
+      "sha256": "96093273b3069722db2fbaa0c8f890e486be6d55076111b226cc454de6194a31"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Naive_Bayes_val_reporte.json",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Naive_Bayes_val_reporte.json",
+      "sha256": "4cdd47b59a75a6bedf7b95742bf4acc29a8acfe14fa04df395ef4df2c1169bb7"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/Stacking_val_confusion.npy",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/Stacking_val_confusion.npy",
+      "sha256": "76cfeb628785cdc82e8725d9c33235a0b876aa174a3f0b47e9321e0605285581"
+    },
+    {
+      "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_azar_captura/requirements-lock.txt",
+      "destination": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_azar_captura/requirements-lock.txt",
+      "sha256": "c740ada2cccc488269860b4755118eb0feafcfffef8b12d3927e34533ad0da53"
+    }
+  ],
+  "prepared_npz_sha256": "24fc2caf86192ee76103fb6d2f5565d5eca317498d38fb3073bfbd40c17d07a7"
+}

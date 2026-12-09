@@ -1,0 +1,18 @@
+[Unit]
+Description=TIC3 BMI270 TCP capture and web GUI
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=raccoon
+WorkingDirectory=/home/raccoon/tic3
+ExecStart=/usr/bin/python3 /home/raccoon/tic3/raspi/imu_server.py --host 0.0.0.0 --port 5001 --control-port 5000 --gui-port 8080 --output /home/raccoon/tic3/sensores --training-output /home/raccoon/tic3/muestras_entrenamiento
+Restart=on-failure
+RestartSec=3
+KillSignal=SIGINT
+TimeoutStopSec=20
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

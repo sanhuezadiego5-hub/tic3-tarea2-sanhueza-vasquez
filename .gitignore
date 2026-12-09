@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ESP-IDF generated output
+build/
+build-*/
+build*/
+managed_components/
+sdkconfig
+sdkconfig.old
+/inferencia/esp32/sample_project/sdkconfig.defaults
+
+# Local runtime data and credentials
+b1-runtime.json
+*.local.json
+/inferencia/raspi/sensores/
+/inferencia/raspi/muestras_entrenamiento/
+*.pcap

@@ -1,0 +1,20 @@
+{
+  "source": "REPLAY TCP SINT\u00c9TICO; no prueba f\u00edsica ni dataset",
+  "predictions": 4,
+  "final_sequence": 999,
+  "intervals_s": [
+    1.0040059860000383,
+    1.027425552000068,
+    0.9758918149999545
+  ],
+  "load_http_response_ms": [
+    14.108237000073132,
+    0.8498099999769693,
+    0.8461800000532094
+  ],
+  "overlap_samples": 200,
+  "window_samples": 400,
+  "dropped_windows": 0,
+  "model_switch_clears_result": true,
+  "no_training_files": true
+}

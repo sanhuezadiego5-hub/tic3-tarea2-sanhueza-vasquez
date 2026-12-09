@@ -1,0 +1,21 @@
+{
+  "active_model_observed": "Naive_Bayes",
+  "observation": "Acquisition stopped when inspected; no current Quieto window available",
+  "quiet_test_windows": 30,
+  "quiet_test_nb_correct": 28,
+  "quiet_test_mean_median_g": [
+    0.9890704154968262,
+    0.10431518405675888,
+    0.042689818888902664
+  ],
+  "previous_hardware_sample_g": [
+    -0.025634765625,
+    -0.009765625,
+    1.002197265625
+  ],
+  "previous_sample_source": "grafica_esp32.json; previous technical check, not a labelled current Quieto trial",
+  "suspected_cause": "orientation differs from training; awaiting user confirmation",
+  "weights_changed": false,
+  "firmware_changed": false,
+  "pc_equivalence": "120/120 classes per model; not yet a same-window live ESP/Python comparison"
+}

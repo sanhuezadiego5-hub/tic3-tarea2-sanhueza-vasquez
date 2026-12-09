@@ -1,0 +1,5 @@
+subject_id,Caminar,Trotar,Correr,Saltar,Quieto,Total
+Diegosan,30,30,20,20,20,120
+Vichovas,30,20,20,20,30,120
+sensores:S01,30,30,30,30,0,120
+sensores:S02,60,60,0,60,0,180

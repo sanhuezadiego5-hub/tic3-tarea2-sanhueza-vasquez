@@ -1,0 +1,116 @@
+{
+  "fs": 200,
+  "window_samples": 400,
+  "channels": [
+    "ax",
+    "ay",
+    "az"
+  ],
+  "unit": "g",
+  "classes": [
+    "Caminar",
+    "Trotar",
+    "Correr",
+    "Saltar",
+    "Quieto"
+  ],
+  "mean": [
+    0.39632904529571533,
+    0.5424161553382874,
+    0.017841508612036705
+  ],
+  "std": [
+    0.9563957452774048,
+    0.8419523239135742,
+    0.3133321702480316
+  ],
+  "gaf_limits": [
+    [
+      -2.332031011581421,
+      7.999755859375
+    ],
+    [
+      -6.520263671875,
+      7.287108898162842
+    ],
+    [
+      -5.589599609375,
+      7.999755859375
+    ]
+  ],
+  "gaf_size": 32,
+  "paa": "numpy.array_split: segmentos de 13/12 muestras; promedio",
+  "gaf": "cos(arccos(clip((PAA-min)/(max-min+1e-8),0,1))_i + phi_j)",
+  "filter": null,
+  "rotation": null,
+  "gravity_removal": false,
+  "step_samples": 400,
+  "trim": {
+    "start_s": 0,
+    "end_s": 0
+  },
+  "config": {
+    "finalized": true,
+    "root": "/home/diego/tic3/Tarea_2/Muestras_para_entrenamiento",
+    "fs": 200,
+    "window_samples": 400,
+    "step_samples": 400,
+    "trim": {
+      "start_s": 0,
+      "end_s": 0
+    },
+    "capture_overrides": {},
+    "sources": {
+      "Diegosan": {
+        "enabled": true,
+        "unit": "g",
+        "clock": "timestamp_ms",
+        "min_dt_ms": 4.99,
+        "max_dt_ms": 5.01,
+        "identities": {
+          "Diegosan": "Diegosan"
+        }
+      },
+      "Vichovas": {
+        "enabled": true,
+        "unit": "g",
+        "clock": "timestamp_ms",
+        "min_dt_ms": 4.99,
+        "max_dt_ms": 5.01,
+        "identities": {
+          "Vichovas": "Vichovas"
+        }
+      },
+      "sensores": {
+        "enabled": true,
+        "unit": "m/s2",
+        "clock": "t_s",
+        "min_dt_ms": 2.5,
+        "max_dt_ms": 7.5,
+        "identities": {
+          "S01": "sensores:S01",
+          "S02": "sensores:S02"
+        }
+      }
+    },
+    "seed": 42,
+    "epochs": 30,
+    "patience": 6,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "test_subjects": [
+      "Vichovas"
+    ],
+    "val_subjects": [
+      "sensores:S01"
+    ],
+    "decision_notes": {
+      "trim": "Cero segundos: usuario confirma inicio en actividad estable; giros ida/vuelta en Correr sin marcas temporales, se conservan como variaci\u00f3n real y limitaci\u00f3n",
+      "subjects": "Usuario confirma S01/S02 distintos de Diegosan/Vichovas",
+      "training_scope": "Cuatro sujetos: montaje/orientaci\u00f3n de S01 y S02 confirmado por usuario el 12-11-2026; se incorpora sensores",
+      "source_root": "Ruta encontrada Muestras_para_entrenamiento; utilizada en auditor\u00eda y confirmaci\u00f3n de sujetos del usuario",
+      "split": "Train Diegosan + sensores:S02; val sensores:S01 (sin Quieto); test Vichovas. Solo dos sujetos tienen Quieto: no es posible cubrir cinco clases en train/val/test disjuntos por sujeto. Se elige S01 como validaci\u00f3n por tener cuatro clases, frente a tres de S02. Se conserva test Vichovas; decisi\u00f3n basada en cobertura y continuidad del protocolo, sin ajustar hiperpar\u00e1metros seg\u00fan test.",
+      "sampling": "200 Hz nominales; t_s legado continuo ~202 Hz efectivo; conversi\u00f3n a g sin remuestreo ni interpolaci\u00f3n."
+    }
+  }
+}

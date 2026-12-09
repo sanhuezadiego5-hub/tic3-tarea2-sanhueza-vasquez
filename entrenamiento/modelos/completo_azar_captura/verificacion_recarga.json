@@ -1,0 +1,8 @@
+{
+  "Naive_Bayes.joblib": "recarga y predicción coinciden",
+  "SVM_RBF.joblib": "recarga y predicción coinciden",
+  "Random_Forest.joblib": "recarga y predicción coinciden",
+  "CNN.keras": "recarga y predicción coinciden",
+  "LSTM.keras": "recarga y predicción coinciden",
+  "Stacking.keras": "recarga y predicción coinciden"
+}

@@ -1,0 +1,45 @@
+{
+  "Caminar": {
+    "precision": 1.0,
+    "recall": 0.85,
+    "f1-score": 0.918918918918919,
+    "support": 40.0
+  },
+  "Trotar": {
+    "precision": 1.0,
+    "recall": 0.65,
+    "f1-score": 0.7878787878787878,
+    "support": 20.0
+  },
+  "Correr": {
+    "precision": 0.5882352941176471,
+    "recall": 1.0,
+    "f1-score": 0.7407407407407407,
+    "support": 10.0
+  },
+  "Saltar": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 10.0
+  },
+  "Quieto": {
+    "precision": 0.625,
+    "recall": 1.0,
+    "f1-score": 0.7692307692307693,
+    "support": 10.0
+  },
+  "accuracy": 0.8555555555555555,
+  "macro avg": {
+    "precision": 0.8426470588235293,
+    "recall": 0.9,
+    "f1-score": 0.8433538433538434,
+    "support": 90.0
+  },
+  "weighted avg": {
+    "precision": 0.9125816993464052,
+    "recall": 0.8555555555555555,
+    "f1-score": 0.8623783068227512,
+    "support": 90.0
+  }
+}

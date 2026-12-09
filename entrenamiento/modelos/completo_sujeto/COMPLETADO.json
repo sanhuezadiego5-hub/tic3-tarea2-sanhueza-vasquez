@@ -1,0 +1,7 @@
+{
+  "smoke": false,
+  "models": 6,
+  "winner_validation": "Naive_Bayes",
+  "training_performed_this_operation": false,
+  "source_run": "/home/diego/tic3/Tarea_2/resultados_pc_20261112_4s_01/completo_sujeto"
+}

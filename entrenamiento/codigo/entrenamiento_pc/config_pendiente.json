@@ -1,0 +1,21 @@
+{
+  "finalized": false,
+  "root": "/home/diego/tic3/Tarea_2/Muestras_para_entrenamiento",
+  "fs": 200,
+  "window_samples": 400,
+  "step_samples": 400,
+  "trim": {"start_s": null, "end_s": null},
+  "capture_overrides": {},
+  "sources": {
+    "Diegosan": {"enabled": true, "unit": "g", "clock": "timestamp_ms", "min_dt_ms": 4.99, "max_dt_ms": 5.01, "identities": {"Diegosan": "Diegosan"}},
+    "Vichovas": {"enabled": true, "unit": "g", "clock": "timestamp_ms", "min_dt_ms": 4.99, "max_dt_ms": 5.01, "identities": {"Vichovas": "Vichovas"}},
+    "sensores": {"enabled": false, "unit": null, "clock": null, "min_dt_ms": 2.5, "max_dt_ms": 7.5, "identities": {"S01": null, "S02": null}}
+  },
+  "seed": 42,
+  "epochs": 30,
+  "patience": 6,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "test_subjects": [],
+  "val_subjects": []
+}

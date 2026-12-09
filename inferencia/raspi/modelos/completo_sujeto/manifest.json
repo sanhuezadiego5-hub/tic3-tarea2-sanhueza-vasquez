@@ -1,0 +1,19 @@
+{
+  "protocol": "sujeto",
+  "source": "/home/diego/tic3/Tarea_2/resultados_pc_20261116_6modelos_01/completo_sujeto",
+  "fs": 200,
+  "window_samples": 400,
+  "inference_step_samples": 200,
+  "sha256": {
+    "preprocesamiento.json": "86a66e1b1afbc856ccb94771f4a0e481c209e764af12293dc7c3a3fe9a4105f4",
+    "orden_caracteristicas.json": "e68ee4d36bfe573b358e99f88eeea0f8e7c01d347874aaa0121e9a3ac7d017dc",
+    "requirements-lock.txt": "c740ada2cccc488269860b4755118eb0feafcfffef8b12d3927e34533ad0da53",
+    "Naive_Bayes.joblib": "a16d5df0f3a37d5ef2602c9d43e7610a69dab2a7d9154f62d1e38627f8f4663e",
+    "Random_Forest.joblib": "6da0d17a8376a3548f030e8a44050808551b6caea1a0eb16fd998ff0e20c9047",
+    "SVM_RBF.joblib": "186651b4f5e2cbd6383fa124bf21cb0a58416891dabe285188cb576df3165e60",
+    "CNN.keras": "fb741b7fb7dbad5d8570f47f7522908ced5d90fedff8c648af65857e44b47e41",
+    "LSTM.keras": "0da2d012c661d6fa3401fdf62cd601ea9dba17ca3fc7cc3d02a8225547b29bf4",
+    "Stacking.keras": "9850ce9847137d64995043834f0e74d26df22a1fbd2cdbe86d585cfde8ee9e43",
+    "validacion.npz": "a79841deb2d8ba159b8c31248a5f35310bd262dafa512003fd5e612eaa338810"
+  }
+}

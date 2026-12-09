@@ -1,0 +1,21 @@
+{
+  "port": "/dev/ttyACM0",
+  "chip": "ESP32-S3 QFN56 revision v0.2",
+  "mac": "redacted",
+  "physical_flash_bytes": 16777216,
+  "physical_psram_bytes": 8388608,
+  "psram_enabled": false,
+  "cpu_mhz": 240,
+  "arena_bytes": 94208,
+  "compiler_optimization": "CONFIG_COMPILER_OPTIMIZATION_PERF + engine -O3 -ffp-contract=off",
+  "watchdog": "5 s; idle tasks on both cores monitored; inference yields one RTOS tick periodically",
+  "inference_core": 1,
+  "acquisition_core": 1,
+  "network_core": 0,
+  "partition_bytes": 393216,
+  "sha256": {
+    "sample_project.bin": "920949c98e6c5e8e24bfe3ada61708e834d89b4f57d5c04216d2eb22eba5761a",
+    "partition_table/partition-table.bin": "b000481677b29b9cbcdb5c96d49453459172089566fbe36caec122cfa9ebd6ee",
+    "bootloader/bootloader.bin": "7dae57509bc4a61ea364af15ac17813bde2d5d40353288a3f604264324c2d227"
+  }
+}

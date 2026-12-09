@@ -1,0 +1,9 @@
+{
+  "feature": "xyz_live_preview_while_esp32_infers",
+  "sample_hz": 200,
+  "gui_refresh_ms": 200,
+  "max_preview_batch": 20,
+  "trace_samples": 400,
+  "rf9_deviation_explicitly_requested": true,
+  "firmware_sha256": "e4a7a9000c22920d3d0b7db5fa7e469863cac11f3e66445561244e38e9405d8f"
+}

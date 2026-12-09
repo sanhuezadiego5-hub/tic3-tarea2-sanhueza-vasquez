@@ -1,0 +1,61 @@
+{
+  "finalized": true,
+  "root": "/home/diego/tic3/Tarea_2/Muestras_para_entrenamiento",
+  "fs": 200,
+  "window_samples": 400,
+  "step_samples": 400,
+  "trim": {
+    "start_s": 0,
+    "end_s": 0
+  },
+  "capture_overrides": {},
+  "sources": {
+    "Diegosan": {
+      "enabled": true,
+      "unit": "g",
+      "clock": "timestamp_ms",
+      "min_dt_ms": 4.99,
+      "max_dt_ms": 5.01,
+      "identities": {
+        "Diegosan": "Diegosan"
+      }
+    },
+    "Vichovas": {
+      "enabled": true,
+      "unit": "g",
+      "clock": "timestamp_ms",
+      "min_dt_ms": 4.99,
+      "max_dt_ms": 5.01,
+      "identities": {
+        "Vichovas": "Vichovas"
+      }
+    },
+    "sensores": {
+      "enabled": false,
+      "unit": "m/s2",
+      "clock": "t_s",
+      "min_dt_ms": 2.5,
+      "max_dt_ms": 7.5,
+      "identities": {
+        "S01": "sensores:S01",
+        "S02": "sensores:S02"
+      },
+      "exclusion_reason": "Orientación/posición sin confirmar por el usuario; no mezclar para entrenar"
+    }
+  },
+  "seed": 42,
+  "epochs": 30,
+  "patience": 6,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "test_subjects": [
+    "Vichovas"
+  ],
+  "val_subjects": [],
+  "decision_notes": {
+    "trim": "Cero segundos: usuario confirma inicio en actividad estable; giros ida/vuelta en Correr sin marcas temporales, se conservan como variación real y limitación",
+    "subjects": "Usuario confirma S01/S02 distintos de Diegosan/Vichovas",
+    "training_scope": "Solo capturas con montaje confirmado: Diegosan/Vichovas",
+    "source_root": "Ruta encontrada Muestras_para_entrenamiento; utilizada en auditoría y confirmación de sujetos del usuario"
+  }
+}

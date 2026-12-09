@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TIC3 · Captura de aceleración</title><style>
+:root{font-family:system-ui,sans-serif;color:#e8eef9;background:#101725}body{max-width:1100px;margin:32px auto;padding:0 20px}h1{margin:0;font-size:28px}h2{font-size:18px;margin:0 0 14px}.muted{color:#a7b7ce;font-size:14px}.top,.actions,.metrics{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.top{justify-content:space-between}.panel{background:#192335;border:1px solid #30425e;border-radius:12px;padding:20px;margin:18px 0}.metrics>div{flex:1;min-width:140px}.number{font-size:27px;font-weight:650}.charts{display:grid;grid-template-columns:1fr 1fr;gap:18px}.charts .panel{margin:0}button{font:inherit;font-weight:600;border:0;border-radius:8px;padding:12px 20px;cursor:pointer;background:#63ddbd;color:#10231e}button.stop{background:#ffb58a;color:#371b0c}button:disabled{opacity:.4;cursor:default}.badge{padding:8px 13px;background:#263951;border-radius:8px}input,select{font:inherit;color:#e8eef9;background:#101725;border:1px solid #48607d;border-radius:7px;padding:9px;width:100%;box-sizing:border-box}.settings{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}label{display:block;font-size:13px;color:#b7c9df}label input,label select{margin-top:6px}.xyz{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0;font-variant-numeric:tabular-nums}.xyz strong{font-size:21px}.settingsnote{grid-column:1/-1}canvas{width:100%;height:230px;display:block}.legend{font-size:13px}.x{color:#64dcbc}.y{color:#7ca9ff}.z{color:#ffb58a}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #30425e}code{word-break:break-all;color:#b7d6fa}#error{color:#ffb58a;min-height:22px}.details{font-size:13px;overflow-wrap:anywhere}@media(max-width:720px){.settings{grid-template-columns:1fr 1fr}.charts{grid-template-columns:1fr}table{font-size:11px}body{margin:20px auto}}
+</style>
+<div class="top"><div><p class="muted">TIC3 · ESP32-S3 → Raspberry Pi</p><h1>Captura de aceleración BMI270</h1></div><span id="connection" class="badge">Conectando…</span></div>
+<section class="panel"><h2>Protocolo fijo</h2>
+<p><strong>200 Hz · ventanas de 2 segundos · 400 muestras XYZ exactas</strong></p>
+<p class="muted">Aceleración ±8 g · paralelo · TCP · binario con CSV automático. Una captura completa contiene 4000 muestras: 10 ventanas, aproximadamente 20 segundos. Entrenamiento e inferencia: FS = 200 y ventana de 400 muestras.</p>
+<p class="muted">Montaje firme en zona lumbar, placa vertical y eje Z hacia atrás del sujeto.</p>
+<p id="configStatus" role="status">Esperando confirmación de la ESP</p></section>
+<section class="panel"><form id="capture"><div class="settings">
+<label>Sujeto<input id="sujeto" value="S01" maxlength="80" required></label>
+<label>Actividad<select id="activity" required><option value="">Selecciona la actividad</option><option value="Caminar">Caminar</option><option value="Trotar">Trotar</option><option value="Correr">Correr</option><option value="Saltar">Saltar</option><option value="Quieto">Quieto</option></select></label>
+</div><p class="muted">CSV: timestamp,sujeto,ax,ay,az,label. Aceleración en g; timestamp en milisegundos nominales.</p>
+<div class="actions"><button id="start" type="submit" disabled>Iniciar captura</button><button id="stop" type="button" class="stop" disabled>Detener y guardar</button><strong id="state">Esperando ESP</strong></div></form>
+<p class="muted">Solo se guardan ventanas completas de 400 muestras. Una parada anticipada descarta la última ventana incompleta. Espera la confirmación de guardado.</p><div id="error" role="alert"></div><div id="device" class="details muted"></div></section>
+<section class="panel metrics"><div><div class="muted">Ventanas guardadas</div><div id="blocks" class="number">0</div></div><div><div class="muted">Muestras de aceleración guardadas</div><div id="accCount" class="number">0</div></div><div><div class="muted">Errores / bloques incompletos</div><div id="errors" class="number">0 / 0</div></div></section>
+<section class="panel"><h2>Aceleración · m/s²</h2><div class="xyz"><span class="x">a_x <strong id="ax">—</strong></span><span class="y">a_y <strong id="ay">—</strong></span><span class="z">a_z <strong id="az">—</strong></span></div><canvas id="accChart"></canvas><p id="accInfo" class="muted">Esperando muestras</p></section>
+<section class="panel"><h2>Sesiones</h2><div style="overflow:auto"><table><thead><tr><th>Sesión</th><th>Inicio</th><th>Estado</th><th>Muestras de aceleración</th><th>Sujeto / actividad</th><th>CSV</th></tr></thead><tbody id="sessions"></tbody></table></div><p class="details">Bloques: <code id="storage">—</code></p><p class="details">CSV: <code id="trainingStorage">—</code></p></section>
+<section class="panel"><h2>Red del laboratorio</h2><p class="muted">WiFi LAB.SISTEMAS DE COMUNICACIONES, Raspberry en modo cliente. Datos TCP 5001 · control TCP 5000 · GUI 8080. Revisa descartes y errores antes de entrenar.</p></section>
+<script>
+const $=id=>document.getElementById(id);let busy=false,refreshing=false;
+function plot(id,block){const c=$(id),dpr=window.devicePixelRatio||1,w=c.clientWidth,h=230;c.width=w*dpr;c.height=h*dpr;const g=c.getContext('2d');g.scale(dpr,dpr);g.fillStyle='#a7b7ce';g.font='11px system-ui';if(!block||!block.values.length){g.fillText('Esperando muestras',15,30);return;}const rows=block.values;let lo=Math.min(...rows.flat()),hi=Math.max(...rows.flat());if(hi-lo<.01){lo-=.01;hi+=.01;}let pad=(hi-lo)*.1;lo-=pad;hi+=pad;const left=58,top=15,right=w-12,bottom=h-30;for(let i=0;i<5;i++){const y=top+(bottom-top)*i/4;g.strokeStyle='#30425e';g.beginPath();g.moveTo(left,y);g.lineTo(right,y);g.stroke();g.fillText((hi-(hi-lo)*i/4).toFixed(2),3,y+4);}const times=block.read_us,first=times[0],span=Math.max(1,times.at(-1)-first);g.fillText('0 s',left,h-8);g.fillText((span/1e6).toFixed(3)+' s',right-48,h-8);['#64dcbc','#7ca9ff','#ffb58a'].forEach((color,axis)=>{g.strokeStyle=color;g.lineWidth=1.4;g.beginPath();rows.forEach((r,i)=>{const x=left+(right-left)*(times[i]-first)/span,y=top+(bottom-top)*(hi-r[axis])/(hi-lo);i?g.lineTo(x,y):g.moveTo(x,y);});g.stroke();});}
+
+function render(s){
+ $('connection').textContent='Servidor disponible';
+ $('blocks').textContent=s.totals.blocks.toLocaleString();
+ $('accCount').textContent=s.totals.samples.acceleration.toLocaleString();
+ $('errors').textContent=`${s.totals.errors} / ${s.totals.incomplete}`;
+ $('storage').textContent=s.storage;$('trainingStorage').textContent=s.training_storage;
+ const peers=s.peers.filter(p=>p.online),p=peers[0]||s.peers.at(-1);
+ const ready=peers.length&&peers.every(p=>p.effective_config&&Object.entries(s.fixed_capture).every(([k,v])=>p.effective_config[k]===v)&&!p.pending_config&&p.confirmed);
+ const stopped=peers.length&&peers.every(p=>!p.desired&&[0,6].includes(p.reported));
+ $('start').disabled=busy||!ready||!stopped;
+ $('stop').disabled=busy||!peers.some(p=>p.desired);
+ $('sujeto').disabled=$('activity').disabled=busy||!stopped;
+ $('state').textContent=p?.state||'Esperando ESP';
+ $('device').textContent=p?`ESP ${p.device} · IP ${p.address}`:'Conecta la ESP con el firmware de aceleración actualizado.';
+ $('configStatus').textContent=ready?'Contrato confirmado: 200 Hz · 2 s · 400 muestras por ventana':p?.config_error||'Esperando ESP con firmware de aceleración y parámetros fijos';
+ const v=p?.preview.acceleration,points=v?.points||[];
+ ['ax','ay','az'].forEach((id,i)=>$(id).textContent=v?.xyz?v.xyz[i].toFixed(3):'—');
+ plot('accChart',{values:points.map(p=>p.slice(1)),read_us:points.map(p=>p[0]*1000)});
+ const b=p?.latest.acceleration;
+ $('accInfo').textContent=b?`Última ventana: ${b.sample_count} muestras · ${b.sample_hz} Hz · descartes ${b.drops} · errores I2C ${b.i2c_errors}`:'Esperando ventanas completas';
+ $('sessions').replaceChildren();
+ const names={start_pending:'Inicio pendiente',recording:'Midiendo',stop_pending:'Guardando',stopped_and_saved:'Guardada',target_reached_and_saved:'Objetivo completado',interrupted_unconfirmed:'Interrumpida'};
+ s.sessions.forEach(t=>{const row=document.createElement('tr');[t.id.slice(0,12),new Date(t.requested_start_utc).toLocaleString(),t.validation_status==='failed'?'Captura no válida':names[t.result]||t.result,String(t.samples.acceleration||0),`${t.sujeto||'—'} / ${t.label||'—'}`,t.training_csv?'Descargar CSV':'Pendiente'].forEach((value,i)=>{const cell=document.createElement('td');if(i===5&&t.training_csv){const link=document.createElement('a');link.href='/api/dataset/'+t.id;link.download=t.training_filename;link.textContent=value;link.style.color='#63ddbd';cell.append(link);}else cell.textContent=value;row.append(cell);});$('sessions').append(row);});
+}
+async function refresh(){if(refreshing)return;refreshing=true;try{const r=await fetch('/api/status',{cache:'no-store'});if(!r.ok)throw Error('Servidor no disponible');render(await r.json());}catch(e){$('connection').textContent='Sin conexión';$('start').disabled=$('stop').disabled=true;$('error').textContent=e.message;}finally{refreshing=false;}}
+async function command(action,body){busy=true;$('start').disabled=$('stop').disabled=true;$('error').textContent='';try{const r=await fetch('/api/'+action,{method:'POST',headers:{'X-TIC3-Control':'1','Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});const s=await r.json();if(!r.ok)throw Error(s.error);}catch(e){$('error').textContent=e.message;}finally{busy=false;await refresh();}}
+$('capture').onsubmit=e=>{e.preventDefault();command('start',{sujeto:$('sujeto').value.trim(),label:$('activity').value});};$('stop').onclick=()=>command('stop');refresh();setInterval(refresh,200);
+</script></html>

@@ -1,0 +1,1 @@
+Selección de seis modelos del entrenamiento completo del 12-11-2026. No se reentrenó; se conservaron modelos, transformadores, métricas y particiones. CNN+LSTM mantiene el nombre técnico Stacking. Ver entrega/INFORME_FINAL.md de la carpeta superior.

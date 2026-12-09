@@ -1,0 +1,261 @@
+{
+  "provisional": false,
+  "files": [
+    {
+      "source": "Diegosan/Caminar/Diegosan_Caminar_20261111_193841_UTC_13927c54035d4a8ba3ad3d6dba251bc8.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Caminar/Diegosan_Caminar_20261111_193906_UTC_e31eb7fc26034365b28cbe96ce81b9a1.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Caminar/Diegosan_Caminar_20261111_194010_UTC_8f48db7406754aea9ef232ea76007c44.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Correr/Diegosan_Correr_20261111_200938_UTC_89e0cd920c4a4b118f951f49ca76e0bb.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Correr/Diegosan_Correr_20261111_201008_UTC_f5f7decc34804b74ad1b4be5a564135d.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Quieto/Diegosan_Quieto_20261111_201052_UTC_4ec519492dc14dcaa162b4657fa3086b.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Quieto/Diegosan_Quieto_20261111_201116_UTC_00cb1d2498414638821ad8a7784a0939.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Saltar/Diegosan_Saltar_20261111_201216_UTC_12cd94e26d2a420f8ceb6bfee83fa056.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Saltar/Diegosan_Saltar_20261111_201247_UTC_0c18cb71b0f648f18f2c7b9cf78ca7de.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Trotar/Diegosan_Trotar_20261111_194053_UTC_9ae2d31b4b0d40ee8a5e633207e77ac9.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Trotar/Diegosan_Trotar_20261111_194119_UTC_3f1ce6e599864caab4f5b6b5a5d31664.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Diegosan/Trotar/Diegosan_Trotar_20261111_200854_UTC_903b9c1a881c4c09b710adac11480cef.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Caminar/Vichovas_Caminar_20261111_192650_UTC_fe6fd8f98d4f4c2184cc292656791960.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Caminar/Vichovas_Caminar_20261111_192837_UTC_4f55d76dc0724b9890fa545b1ed67504.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Caminar/Vichovas_Caminar_20261111_192905_UTC_79ea31b077464e9b9c8b80025f3e1a8d.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Correr/Vichovas_Correr_20261111_193217_UTC_4c5c592c6b8043d8a16d780f318b2cbe.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Correr/Vichovas_Correr_20261111_193300_UTC_9f1a8423afea4a02ae841c7b7aaad3ad.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Quieto/Vichovas_Quieto_20261111_193436_UTC_72ea9ab3ce0a4d8b910f253c14a78f33.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Quieto/Vichovas_Quieto_20261111_193501_UTC_6b33322365214120ac5a50d9cda7000f.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Quieto/Vichovas_Quieto_20261111_193532_UTC_5932b8788b4b4e67b028e8e72e591358.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Saltar/Vichovas_Saltar_20261111_193339_UTC_23f65ed68c5549ffa01d0353f36def19.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Saltar/Vichovas_Saltar_20261111_193409_UTC_d6e0ceefd3c74f2b87404f9b999624b3.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Trotar/Vichovas_Trotar_20261111_193031_UTC_45a8c379149f48b6bbdad9b65ad69f18.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "Vichovas/Trotar/Vichovas_Trotar_20261111_193100_UTC_c8e06c4673c145809782c7d46ed16ece.csv",
+      "rows": 4000,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 10,
+      "discarded_tail_samples": 0
+    },
+    {
+      "source": "sensores/session_20261111_164350_tcp_caminar_S01.csv",
+      "rows": 12130,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 30,
+      "discarded_tail_samples": 130
+    },
+    {
+      "source": "sensores/session_20261111_164631_tcp_trotar_S01.csv",
+      "rows": 12130,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 30,
+      "discarded_tail_samples": 130
+    },
+    {
+      "source": "sensores/session_20261111_165529_tcp_saltar_S01.csv",
+      "rows": 12129,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 30,
+      "discarded_tail_samples": 129
+    },
+    {
+      "source": "sensores/session_20261111_170754_tcp_correr_S01.csv",
+      "rows": 12128,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 30,
+      "discarded_tail_samples": 128
+    },
+    {
+      "source": "sensores/session_20261111_171533_tcp_caminar_S02.csv",
+      "rows": 12128,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 30,
+      "discarded_tail_samples": 128
+    },
+    {
+      "source": "sensores/session_20261111_171717_tcp_caminar_S02.csv",
+      "rows": 12128,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 30,
+      "discarded_tail_samples": 128
+    },
+    {
+      "source": "sensores/session_20261111_171932_tcp_trotar_S02.csv",
+      "rows": 24255,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 60,
+      "discarded_tail_samples": 255
+    },
+    {
+      "source": "sensores/session_20261111_172446_tcp_saltar_S02.csv",
+      "rows": 24256,
+      "invalid_rows": 0,
+      "segments": 1,
+      "windows": 60,
+      "discarded_tail_samples": 256
+    }
+  ]
+}

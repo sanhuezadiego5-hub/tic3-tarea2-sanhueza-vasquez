@@ -1,0 +1,16 @@
+{
+  "device": "ESP32-S3 redacted",
+  "port": "/dev/ttyACM0",
+  "contract": 3,
+  "sample_hz": 200,
+  "transport_samples": 200,
+  "inference_samples": 400,
+  "continuous": true,
+  "inference_location": "Raspberry Pi",
+  "flash_verified": true,
+  "sha256": {
+    "bootloader/bootloader.bin": "444814bf13bd2c7c32b5e8c10477efc869b5dbd6e5157e145cc207cabccf7317",
+    "partition_table/partition-table.bin": "7f00b6c042a89b15b0cac534f82ed988caf29278ff5700b0c511eb1b5bb7c820",
+    "sample_project.bin": "5d00d9a8a6280bb0bd5dea864b2fdd5320d6f78e9835a7f910ac9c1e3e5a8b87"
+  }
+}
