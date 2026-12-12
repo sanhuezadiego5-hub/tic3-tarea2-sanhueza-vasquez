@@ -17,7 +17,6 @@ Repositorio consolidado para la Parte A (entrenamiento) y las partes B1/B2 (infe
 - `nota1/`: digest IEEE editable y PDF (dos páginas).
 - `nota2/`: presentación oficial en PDF adjuntada por el grupo y archivo PPTX editable disponible.
 - `enunciado/`: instructivo aplicado.
-- `PENDIENTES_DE_ENTREGA.md`: alcance y limitaciones de las mediciones disponibles; no sustituye datos ausentes.
 
 ## Raspberry Pi
 
