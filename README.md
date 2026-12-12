@@ -14,10 +14,10 @@ Repositorio consolidado para la Parte A (entrenamiento) y las partes B1/B2 (infe
 - `inferencia/esp32/b2/`: motor C, verificadores, benchmark, manifiesto y paquetes de los seis modelos para la ESP32.
 - `inferencia/evidencias/`: resultados medidos y verificaciones disponibles.
 - `prompts.md`: los registros completos adjuntos de Parte A, B1 y B2, incluidos sus prompts literales y notas de resultado/uso.
-- `nota1/`: digest IEEE editable y PDF (una página, dentro del máximo de dos).
-- `nota2/`: presentación del grupo (PPTX original adjunto).
+- `nota1/`: digest IEEE editable y PDF (dos páginas).
+- `nota2/`: presentación oficial en PDF adjuntada por el grupo y archivo PPTX editable disponible.
 - `enunciado/`: instructivo aplicado.
-- `PENDIENTES_DE_ENTREGA.md`: tareas de evaluación aún no respaldadas por evidencia.
+- `PENDIENTES_DE_ENTREGA.md`: alcance y limitaciones de las mediciones disponibles; no sustituye datos ausentes.
 
 ## Raspberry Pi
 
@@ -69,4 +69,4 @@ El comando `--smoke` comprueba el flujo de entrenamiento con una ejecución cort
 
 ## Comparación y limitaciones documentadas
 
-La comparación de F1 y Raspberry Pi está en `entrenamiento/resultados/comparacion_6_modelos.md`. La verificación PC informa equivalencia de clases entre C y Python. La evidencia física disponible registra inferencia Naive Bayes con BMI270 en 278,932–280,215 ms; no hay medición de RAM ni mediciones ESP32 para los otros cinco modelos. La demostración presencial ya fue realizada.
+La comparación de seis modelos, incluidos F1 por protocolo y recursos Raspberry Pi/ESP32 disponibles, está en `entrenamiento/resultados/comparacion_6_modelos.md`. La evidencia C/Python informa 720/720 clases iguales (120 por modelo). En ESP32 se conserva una serie física breve de Naive Bayes y la latencia LSTM reportada en la PPT anterior; esta última no tiene log bruto adjunto. La arena estática común es 92 KiB; la RAM total por modelo no está medida. La demostración presencial ya fue realizada.
